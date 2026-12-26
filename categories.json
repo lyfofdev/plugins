@@ -1,0 +1,11 @@
+[
+  { "id": "languages", "name": "Languages", "description": "Write idiomatic Go, Python, TypeScript, C# and more.", "color": "#d8402b", "subcategories": [] },
+  { "id": "frameworks", "name": "Frameworks", "description": "Conventions for React, Astro, .NET, Node.js and others.", "color": "#1f6fb5", "subcategories": [] },
+  { "id": "development", "name": "Development", "description": "Plan, test, review, debug and ship software.", "color": "#0c6b4f", "subcategories": [] },
+  { "id": "design", "name": "Design", "description": "Interfaces, visual systems and brand work.", "color": "#c2347a", "subcategories": [] },
+  { "id": "writing", "name": "Writing", "description": "Draft, edit and structure articles and docs.", "color": "#e29a00", "subcategories": [] },
+  { "id": "social-media", "name": "Social media", "description": "Turn ideas into posts, threads and schedules.", "color": "#1f6fb5", "subcategories": [] },
+  { "id": "marketing-sales", "name": "Marketing and sales", "description": "Campaigns, landing pages, outreach and proposals.", "color": "#0c6b4f", "subcategories": [] },
+  { "id": "personal-finance", "name": "Personal finance", "description": "Budgets, spending reviews and savings plans.", "color": "#e29a00", "subcategories": [] },
+  { "id": "productivity", "name": "Productivity", "description": "Notes, planning and everyday admin.", "color": "#d8402b", "subcategories": [] }
+]

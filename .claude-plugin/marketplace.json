@@ -1,0 +1,10 @@
+{
+  "name": "lyfofdev",
+  "owner": {
+    "name": "Lyfofdev"
+  },
+  "metadata": {
+    "description": "Skills and plugins for Claude Code, Codex and Grok: software development, writing, social media, marketing, sales, and personal finance."
+  },
+  "plugins": []
+}
