@@ -1,9 +1,0 @@
-{
-  "name": "web-stack",
-  "version": "1.0.0",
-  "description": "Current best practices for React, Next.js, Node.js, Clerk, Supabase and Postgres, plus a checker that tests database changes and tries to break in.",
-  "author": {
-    "name": "Lyfofdev"
-  },
-  "license": "MIT"
-}

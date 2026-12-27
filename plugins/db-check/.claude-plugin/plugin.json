@@ -1,0 +1,9 @@
+{
+  "name": "db-check",
+  "version": "1.0.0",
+  "description": "Run your migrations on a throwaway Postgres database and try to break in before you deploy.",
+  "author": {
+    "name": "Lyfofdev"
+  },
+  "license": "MIT"
+}

@@ -19,17 +19,74 @@
       ]
     },
     {
-      "name": "web-stack",
-      "source": "./plugins/web-stack",
-      "description": "Current best practices for React, Next.js, Node.js, Clerk, Supabase and Postgres, plus a checker that tests database changes and tries to break in.",
+      "name": "react",
+      "source": "./plugins/react",
+      "description": "React components, effects, forms, performance and reliability, the current way.",
       "category": "frameworks",
       "tags": [
-        "react",
+        "react"
+      ]
+    },
+    {
+      "name": "nextjs",
+      "source": "./plugins/nextjs",
+      "description": "Next.js 15 and 16 for production: routes, caching, server actions, data access and deployment.",
+      "category": "frameworks",
+      "tags": [
         "nextjs",
-        "nodejs",
+        "react"
+      ]
+    },
+    {
+      "name": "clerk",
+      "source": "./plugins/clerk",
+      "description": "Add Clerk, protect pages, isolate organizations, sync users, upgrade and go live.",
+      "category": "frameworks",
+      "tags": [
         "clerk",
+        "auth",
+        "nextjs"
+      ]
+    },
+    {
+      "name": "nodejs",
+      "source": "./plugins/nodejs",
+      "description": "Dependable Node.js services: servers, requests, files, TypeScript, observability, performance and stuck processes.",
+      "category": "frameworks",
+      "tags": [
+        "nodejs",
+        "typescript"
+      ]
+    },
+    {
+      "name": "supabase",
+      "source": "./plugins/supabase",
+      "description": "Secure and run Supabase: table policies, sign-in, queries, storage, edge functions, migrations and launch.",
+      "category": "development",
+      "tags": [
         "supabase",
         "postgres",
+        "security"
+      ]
+    },
+    {
+      "name": "postgres",
+      "source": "./plugins/postgres",
+      "description": "Postgres from table design to production: correct SQL, speed, safe migrations, concurrency and operations.",
+      "category": "development",
+      "tags": [
+        "postgres",
+        "sql"
+      ]
+    },
+    {
+      "name": "db-check",
+      "source": "./plugins/db-check",
+      "description": "Run your migrations on a throwaway Postgres database and try to break in before you deploy.",
+      "category": "development",
+      "tags": [
+        "postgres",
+        "supabase",
         "sql",
         "security"
       ]

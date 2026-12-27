@@ -1,0 +1,9 @@
+{
+  "name": "nodejs",
+  "version": "1.0.0",
+  "description": "Dependable Node.js services: servers, requests, files, TypeScript, observability, performance and stuck processes.",
+  "author": {
+    "name": "Lyfofdev"
+  },
+  "license": "MIT"
+}

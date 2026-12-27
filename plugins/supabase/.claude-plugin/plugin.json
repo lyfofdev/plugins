@@ -1,0 +1,12 @@
+{
+  "name": "supabase",
+  "version": "1.0.0",
+  "description": "Secure and run Supabase: table policies, sign-in, queries, storage, edge functions, migrations and launch.",
+  "author": {
+    "name": "Lyfofdev"
+  },
+  "license": "MIT",
+  "dependencies": [
+    "db-check"
+  ]
+}

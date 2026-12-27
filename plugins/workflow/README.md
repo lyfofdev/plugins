@@ -28,6 +28,8 @@ Claude Code, on Sonnet and Haiku, in small sample projects. The skills are plain
 
 ## Install
 
+### The whole plugin
+
 ```
 # Claude Code
 /plugin marketplace add lyfofdev/plugins
@@ -41,3 +43,11 @@ codex plugin add workflow@lyfofdev
 grok plugin marketplace add lyfofdev/plugins
 grok plugin install workflow@lyfofdev/plugins
 ```
+
+### One skill
+
+```
+npx skills add lyfofdev/plugins --skill right-size
+```
+
+Use any name from the table. It asks which tool to install for; add `-a claude-code`, `-a codex` or `-a grok` to skip the question. This uses the open source [skills installer](https://github.com/vercel-labs/skills) and needs Node.js 22.20 or later.

@@ -1,0 +1,9 @@
+{
+  "name": "clerk",
+  "version": "1.0.0",
+  "description": "Add Clerk, protect pages, isolate organizations, sync users, upgrade and go live.",
+  "author": {
+    "name": "Lyfofdev"
+  },
+  "license": "MIT"
+}

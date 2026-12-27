@@ -1,0 +1,9 @@
+{
+  "name": "react",
+  "version": "1.0.0",
+  "description": "React components, effects, forms, performance and reliability, the current way.",
+  "author": {
+    "name": "Lyfofdev"
+  },
+  "license": "MIT"
+}

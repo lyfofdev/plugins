@@ -1,0 +1,12 @@
+{
+  "name": "postgres",
+  "version": "1.0.0",
+  "description": "Postgres from table design to production: correct SQL, speed, safe migrations, concurrency and operations.",
+  "author": {
+    "name": "Lyfofdev"
+  },
+  "license": "MIT",
+  "dependencies": [
+    "db-check"
+  ]
+}
