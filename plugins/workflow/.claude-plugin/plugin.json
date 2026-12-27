@@ -1,0 +1,9 @@
+{
+  "name": "workflow",
+  "version": "1.0.0",
+  "description": "Plan the right amount, keep track of decisions, and hand work over cleanly. Three skills that run only when you call them.",
+  "author": {
+    "name": "Lyfofdev"
+  },
+  "license": "MIT"
+}
