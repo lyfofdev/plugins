@@ -6,5 +6,17 @@
   "metadata": {
     "description": "Skills and plugins for Claude Code, Codex and Grok: software development, writing, social media, marketing, sales, and personal finance."
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "workflow",
+      "source": "./plugins/workflow",
+      "description": "Plan the right amount, keep track of decisions, and hand work over cleanly. Three skills that run only when you call them.",
+      "category": "development",
+      "tags": [
+        "planning",
+        "handoff",
+        "decisions"
+      ]
+    }
+  ]
 }
