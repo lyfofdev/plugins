@@ -17,6 +17,22 @@
         "handoff",
         "decisions"
       ]
+    },
+    {
+      "name": "web-stack",
+      "source": "./plugins/web-stack",
+      "description": "Current best practices for React, Next.js, Node.js, Clerk, Supabase and Postgres, plus a checker that tests database changes and tries to break in.",
+      "category": "frameworks",
+      "tags": [
+        "react",
+        "nextjs",
+        "nodejs",
+        "clerk",
+        "supabase",
+        "postgres",
+        "sql",
+        "security"
+      ]
     }
   ]
 }
