@@ -27,7 +27,7 @@ hooks, commands and agents, can differ between tools, so test those in each one.
 
 ## Categories
 
-`languages`, `frameworks`, `development`, `design`, `writing`, `social-media`, `marketing-sales`, `personal-finance`, `productivity`
+`languages`, `frameworks`, `development`, `design`, `video`, `writing`, `social-media`, `marketing-sales`, `personal-finance`, `productivity`
 
 ## Add a plugin
 

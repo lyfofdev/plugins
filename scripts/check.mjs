@@ -7,6 +7,7 @@ const categories = readJson("categories.json").map((c) => c.id);
 const errors = [];
 const seen = new Set();
 const skills = new Map();
+const scripts = new Map(); // skills install alone, so shared scripts are copied and must stay identical
 
 for (const { name, source, description, category } of readJson(".claude-plugin/marketplace.json").plugins) {
   const label = name ?? "unnamed plugin";
@@ -25,6 +26,13 @@ for (const { name, source, description, category } of readJson(".claude-plugin/m
     if (!about || about.length > 1024) errors.push(`${path}: needs a description of at most 1024 characters`);
     if (skills.has(skill)) errors.push(`${path}: "${skill}" is already used by ${skills.get(skill)}`);
     skills.set(skill, name);
+    const folder = `${source}/skills/${skill}/scripts`;
+    for (const file of existsSync(folder) ? readdirSync(folder) : []) {
+      const text = readFileSync(`${folder}/${file}`, "utf8");
+      const first = scripts.get(file) ?? { folder, text };
+      if (first.text !== text) errors.push(`${folder}/${file}: differs from the copy in ${first.folder}`);
+      scripts.set(file, first);
+    }
   }
 }
 

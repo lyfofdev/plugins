@@ -4,7 +4,7 @@
     "name": "Lyfofdev"
   },
   "metadata": {
-    "description": "Skills and plugins for Claude Code, Codex and Grok: software development, writing, social media, marketing, sales, and personal finance."
+    "description": "Skills and plugins for Claude Code, Codex and Grok: software development, video, writing, social media, marketing, sales, and personal finance."
   },
   "plugins": [
     {
@@ -89,6 +89,60 @@
         "supabase",
         "sql",
         "security"
+      ]
+    },
+    {
+      "name": "netlify",
+      "source": "./plugins/netlify",
+      "description": "Netlify mockups and launches: build an honest mockup site, share it so the client can really open it, then go live.",
+      "category": "frameworks",
+      "tags": [
+        "netlify",
+        "mockups",
+        "websites"
+      ]
+    },
+    {
+      "name": "python",
+      "source": "./plugins/python",
+      "description": "Python that installs the same everywhere, survives upgrades, and handles files, programs and asyncio safely.",
+      "category": "languages",
+      "tags": [
+        "python",
+        "uv",
+        "asyncio"
+      ]
+    },
+    {
+      "name": "golang",
+      "source": "./plugins/golang",
+      "description": "Go services and concurrency for production, current to Go 1.27, with upgrades and measured performance.",
+      "category": "languages",
+      "tags": [
+        "go",
+        "golang"
+      ]
+    },
+    {
+      "name": "video",
+      "source": "./plugins/video",
+      "description": "Edit video with ffmpeg on your own computer: cuts, captions, sound and exports that play everywhere, each one measured.",
+      "category": "video",
+      "tags": [
+        "video",
+        "ffmpeg",
+        "captions"
+      ]
+    },
+    {
+      "name": "animation",
+      "source": "./plugins/animation",
+      "description": "Make animated videos from C++ with one small header: shapes, text, motion and encoding, plus how to make it look good.",
+      "category": "video",
+      "tags": [
+        "animation",
+        "cpp",
+        "video"
       ]
     }
   ]

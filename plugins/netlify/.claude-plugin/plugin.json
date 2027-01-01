@@ -1,0 +1,9 @@
+{
+  "name": "netlify",
+  "version": "1.0.0",
+  "description": "Netlify mockups and launches: build an honest mockup site, share it so the client can really open it, then go live.",
+  "author": {
+    "name": "Lyfofdev"
+  },
+  "license": "MIT"
+}

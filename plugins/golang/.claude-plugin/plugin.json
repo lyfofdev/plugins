@@ -1,0 +1,9 @@
+{
+  "name": "golang",
+  "version": "1.0.0",
+  "description": "Go services and concurrency for production, current to Go 1.27, with upgrades and measured performance.",
+  "author": {
+    "name": "Lyfofdev"
+  },
+  "license": "MIT"
+}

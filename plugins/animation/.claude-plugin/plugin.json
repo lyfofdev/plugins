@@ -1,0 +1,9 @@
+{
+  "name": "animation",
+  "version": "1.0.0",
+  "description": "Make animated videos from C++ with one small header: shapes, text, motion and encoding, plus how to make it look good.",
+  "author": {
+    "name": "Lyfofdev"
+  },
+  "license": "MIT"
+}

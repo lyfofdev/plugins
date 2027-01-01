@@ -1,0 +1,9 @@
+{
+  "name": "python",
+  "version": "1.0.0",
+  "description": "Python that installs the same everywhere, survives upgrades, and handles files, programs and asyncio safely.",
+  "author": {
+    "name": "Lyfofdev"
+  },
+  "license": "MIT"
+}

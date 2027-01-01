@@ -1,0 +1,9 @@
+{
+  "name": "video",
+  "version": "1.0.0",
+  "description": "Edit video with ffmpeg on your own computer: cuts, captions, sound and exports that play everywhere, each one measured.",
+  "author": {
+    "name": "Lyfofdev"
+  },
+  "license": "MIT"
+}
